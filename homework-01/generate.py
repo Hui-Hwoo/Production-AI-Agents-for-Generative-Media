@@ -68,7 +68,8 @@ def wait_ready(base: str, token: str, deadline_s: int = 900) -> None:
             if data.get("data"):
                 return
         except urllib.error.HTTPError as exc:
-            if exc.code not in (429, 502, 503, 504):
+            # 404: the tunnel URL answers before the container is routed
+            if exc.code not in (404, 429, 502, 503, 504):
                 raise
         except (urllib.error.URLError, TimeoutError, json.JSONDecodeError):
             pass

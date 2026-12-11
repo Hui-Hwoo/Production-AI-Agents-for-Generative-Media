@@ -9,6 +9,8 @@ phone on a ledge and the self-timer.
 - Run: Nebius Serverless Endpoint (Sana template), preemptible
 - Settings: 512×768, 20 steps, guidance 4.5, seed 7 for every image
 
+![The 10 poses](pose-guide.jpg)
+
 ## The 10 poses
 
 Same traveler, same outfit, same seed: only the pose and the place change
@@ -42,14 +44,34 @@ python3 generate.py --gpu L40S --created-at HH:MM:SS --running-at HH:MM:SS
 python3 cost.py outputs/<run>/metrics.json --price <USD per hour>
 ```
 
+## Results
+
+Run on 2026-12-11, Sana Endpoint on one preemptible L40S (`gpu-l40s-a`, `1gpu-8vcpu-32gb`), eu-north1.
+Images and times: [outputs/20261211-002955/](outputs/20261211-002955/).
+
+| Part | Time | Source |
+|---|---|---|
+| Startup (create → container started) | 127.4 s | Endpoint logs |
+| Model load (container started → `/v1/models` ready) | 56.9 s | `generate.py` |
+| Generation, median of 10 (first image 7.3 s, warm-up) | 3.466 s | `generate.py`, network included |
+
+Cost at $0.75 per hour (L40S preemptible): F = $0.0384 per run, c = $0.00072 per image.
+
+| N | Cost per image |
+|---|---|
+| 1 | $0.0391 |
+| 10 | $0.0046 |
+| 100 | $0.0011 |
+| 1000 | $0.00076 |
+
 ## Answers
 
 | Q | Answer |
 |---|---|
-| 1. Idea | _TODO_ |
-| 2. Model | Sana 1600M |
+| 1. Idea | A pose guide for solo travelers: 10 photo poses to copy when taking photos alone with a tripod and self-timer. When I travel alone nobody directs me, so a visual reference makes natural-looking shots much easier. |
+| 2. Model | Sana 1600M (Efficient-Large-Model/Sana_1600M_1024px_diffusers) |
 | 3. Modality | Image |
 | 4. How | Endpoint |
-| 5. GPU | _TODO_ |
-| 6. Median s per image | _TODO_ |
-| 7. Cost per image at N = 1000 | _TODO_ |
+| 5. GPU | L40S |
+| 6. Median s per image | 3.466 |
+| 7. Cost per image at N = 1000 | $0.00076 |

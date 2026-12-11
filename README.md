@@ -4,7 +4,7 @@ My homework for the [Production AI Agents for Generative Media](https://datatalk
 
 | # | Homework | Status |
 |---|---|---|
-| 1 | [GPU Media Worker — Solo Trip Pose Guide](homework-01/) | Code ready, waiting for Nebius credits to run |
+| 1 | [GPU Media Worker — Solo Trip Pose Guide](homework-01/) | Done |
 | 2 | [Media Agent](homework-02/) | Setup ready; Q4–Q6 need only a Token Factory key, Q1–Q3 wait for GPU credits |
 | 3 | Batch Media Generation at Scale | Not released yet |
 

@@ -1,0 +1,103 @@
+{
+  "mode": "endpoint",
+  "gpu": "L40S",
+  "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+  "settings": {
+    "size": "512x768",
+    "num_inference_steps": 20,
+    "guidance_scale": 4.5,
+    "negative_prompt": "",
+    "seed": 7
+  },
+  "startup_s": 127.4,
+  "load_s": 56.9,
+  "latency_s": [
+    7.338,
+    3.164,
+    3.644,
+    3.446,
+    3.367,
+    3.658,
+    3.323,
+    3.661,
+    3.485,
+    3.324
+  ],
+  "median_s": 3.466,
+  "first_s": 7.338,
+  "assets": [
+    {
+      "id": "01-back-view",
+      "label": "背影远眺",
+      "file": "01-back-view.png",
+      "latency_s": 7.338
+    },
+    {
+      "id": "02-look-back",
+      "label": "回眸一瞥",
+      "file": "02-look-back.png",
+      "latency_s": 3.164
+    },
+    {
+      "id": "03-sit-steps",
+      "label": "台阶侧坐",
+      "file": "03-sit-steps.png",
+      "latency_s": 3.644
+    },
+    {
+      "id": "04-walk-toward",
+      "label": "迎面走来",
+      "file": "04-walk-toward.png",
+      "latency_s": 3.446
+    },
+    {
+      "id": "05-railing",
+      "label": "倚靠栏杆",
+      "file": "05-railing.png",
+      "latency_s": 3.367
+    },
+    {
+      "id": "06-cafe-window",
+      "label": "咖啡窗边",
+      "file": "06-cafe-window.png",
+      "latency_s": 3.658
+    },
+    {
+      "id": "07-arms-open",
+      "label": "张开双臂",
+      "file": "07-arms-open.png",
+      "latency_s": 3.323
+    },
+    {
+      "id": "08-suitcase",
+      "label": "行李箱小坐",
+      "file": "08-suitcase.png",
+      "latency_s": 3.661
+    },
+    {
+      "id": "09-doorway-frame",
+      "label": "门框框景",
+      "file": "09-doorway-frame.png",
+      "latency_s": 3.485
+    },
+    {
+      "id": "10-map",
+      "label": "低头看地图",
+      "file": "10-map.png",
+      "latency_s": 3.324
+    }
+  ],
+  "prompts": {
+    "01-back-view": "Full-body travel photograph, natural soft daylight, warm film tones, shallow depth of field, clean composition with space around the person, realistic proportions, no text, no logos, no watermark. A photo of the same young solo traveler with shoulder-length black hair, wearing a cream linen shirt, olive cargo trousers, white sneakers and a small tan crossbody bag, standing with their back to the camera on a cliffside viewpoint, looking out over a wide turquoise bay, hands relaxed at their sides.",
+    "02-look-back": "Full-body travel photograph, natural soft daylight, warm film tones, shallow depth of field, clean composition with space around the person, realistic proportions, no text, no logos, no watermark. A photo of the same young solo traveler with shoulder-length black hair, wearing a cream linen shirt, olive cargo trousers, white sneakers and a small tan crossbody bag, walking away from the camera along a narrow cobblestone alley with pastel houses, glancing back over one shoulder with a soft smile.",
+    "03-sit-steps": "Full-body travel photograph, natural soft daylight, warm film tones, shallow depth of field, clean composition with space around the person, realistic proportions, no text, no logos, no watermark. A photo of the same young solo traveler with shoulder-length black hair, wearing a cream linen shirt, olive cargo trousers, white sneakers and a small tan crossbody bag, sitting sideways on old stone steps, one knee raised, one arm resting on the knee, looking away from the camera toward the street.",
+    "04-walk-toward": "Full-body travel photograph, natural soft daylight, warm film tones, shallow depth of field, clean composition with space around the person, realistic proportions, no text, no logos, no watermark. A photo of the same young solo traveler with shoulder-length black hair, wearing a cream linen shirt, olive cargo trousers, white sneakers and a small tan crossbody bag, walking toward the camera mid-stride on a sunny city sidewalk, one hand adjusting a straw hat, looking down and smiling.",
+    "05-railing": "Full-body travel photograph, natural soft daylight, warm film tones, shallow depth of field, clean composition with space around the person, realistic proportions, no text, no logos, no watermark. A photo of the same young solo traveler with shoulder-length black hair, wearing a cream linen shirt, olive cargo trousers, white sneakers and a small tan crossbody bag, leaning forward with both elbows on a white seaside railing, body turned three-quarters away, gazing at sailboats on the sea.",
+    "06-cafe-window": "Full-body travel photograph, natural soft daylight, warm film tones, shallow depth of field, clean composition with space around the person, realistic proportions, no text, no logos, no watermark. A photo of the same young solo traveler with shoulder-length black hair, wearing a cream linen shirt, olive cargo trousers, white sneakers and a small tan crossbody bag, sitting at a small table by a cafe window, holding a coffee cup with both hands, looking out of the window, side profile.",
+    "07-arms-open": "Full-body travel photograph, natural soft daylight, warm film tones, shallow depth of field, clean composition with space around the person, realistic proportions, no text, no logos, no watermark. A photo of the same young solo traveler with shoulder-length black hair, wearing a cream linen shirt, olive cargo trousers, white sneakers and a small tan crossbody bag, standing on a green hilltop seen from behind, arms stretched wide open toward rolling mountains and a big sky.",
+    "08-suitcase": "Full-body travel photograph, natural soft daylight, warm film tones, shallow depth of field, clean composition with space around the person, realistic proportions, no text, no logos, no watermark. A photo of the same young solo traveler with shoulder-length black hair, wearing a cream linen shirt, olive cargo trousers, white sneakers and a small tan crossbody bag, sitting on a vintage suitcase on an empty train platform, legs crossed, reading a paper ticket, an old train in the background.",
+    "09-doorway-frame": "Full-body travel photograph, natural soft daylight, warm film tones, shallow depth of field, clean composition with space around the person, realistic proportions, no text, no logos, no watermark. A photo of the same young solo traveler with shoulder-length black hair, wearing a cream linen shirt, olive cargo trousers, white sneakers and a small tan crossbody bag, standing in a tall stone archway, one shoulder leaning against the frame, arms loosely crossed, framed by the arch, looking to the side.",
+    "10-map": "Full-body travel photograph, natural soft daylight, warm film tones, shallow depth of field, clean composition with space around the person, realistic proportions, no text, no logos, no watermark. A photo of the same young solo traveler with shoulder-length black hair, wearing a cream linen shirt, olive cargo trousers, white sneakers and a small tan crossbody bag, standing at a quiet street corner, holding an unfolded paper map with both hands, looking down at it, candid unposed moment."
+  },
+  "timing_source": "startup: Endpoint log 'Provisioning resources' 00:26:51.658 -> 'Starting workload container' 00:28:59.081; load: container start -> /v1/models ready, measured by generate.py"
+}
