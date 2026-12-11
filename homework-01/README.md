@@ -16,18 +16,18 @@ phone on a ledge and the self-timer.
 Same traveler, same outfit, same seed: only the pose and the place change
 (prompts in [prompts.py](prompts.py)).
 
-| # | 姿势 | 一个人怎么拍 |
+| # | Pose | How to shoot it alone |
 |---|---|---|
-| 01 | 背影远眺 | 三脚架放身后，定时拍；不用看镜头，最不尴尬 |
-| 02 | 回眸一瞥 | 连拍模式，边走边回头，挑最自然的一张 |
-| 03 | 台阶侧坐 | 手机放低一点，略仰拍，显腿长 |
-| 04 | 迎面走来 | 连拍 + 定时，来回走几趟 |
-| 05 | 倚靠栏杆 | 侧后方 45° 拍，带上远景 |
-| 06 | 咖啡窗边 | 手机靠在桌上的杯子或包上，侧脸逆光 |
-| 07 | 张开双臂 | 背影 + 广角，人放在画面下三分之一 |
-| 08 | 行李箱小坐 | 车站长镜头，留出纵深 |
-| 09 | 门框框景 | 人站在框里，手机放远一点用框做构图 |
-| 10 | 低头看地图 | 抓拍感，假装没注意镜头 |
+| 01 | Back view, looking out | Tripod behind you, self-timer. No need to look at the camera, the least awkward pose |
+| 02 | Glance back | Burst mode, look back over your shoulder while walking, keep the most natural frame |
+| 03 | Sitting sideways on steps | Phone low, shooting slightly upward, makes legs look longer |
+| 04 | Walking toward the camera | Burst mode with the self-timer, walk the same stretch a few times |
+| 05 | Leaning on a railing | Shoot from 45° behind, keep the view in the frame |
+| 06 | Cafe window | Prop the phone on a cup or bag on the table, side profile against the window light |
+| 07 | Arms wide open | Back view with a wide angle, put yourself in the lower third of the frame |
+| 08 | Sitting on a suitcase | Along a long train platform, leave depth behind you |
+| 09 | Framed in a doorway | Stand inside the frame, phone further back, let the arch frame the shot |
+| 10 | Reading a map | Candid feel, act as if you haven't noticed the camera |
 
 ## Run it
 

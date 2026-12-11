@@ -28,61 +28,61 @@
   "assets": [
     {
       "id": "01-back-view",
-      "label": "背影远眺",
+      "label": "Back view, looking out",
       "file": "01-back-view.png",
       "latency_s": 7.338
     },
     {
       "id": "02-look-back",
-      "label": "回眸一瞥",
+      "label": "Glance back",
       "file": "02-look-back.png",
       "latency_s": 3.164
     },
     {
       "id": "03-sit-steps",
-      "label": "台阶侧坐",
+      "label": "Sitting sideways on steps",
       "file": "03-sit-steps.png",
       "latency_s": 3.644
     },
     {
       "id": "04-walk-toward",
-      "label": "迎面走来",
+      "label": "Walking toward the camera",
       "file": "04-walk-toward.png",
       "latency_s": 3.446
     },
     {
       "id": "05-railing",
-      "label": "倚靠栏杆",
+      "label": "Leaning on a railing",
       "file": "05-railing.png",
       "latency_s": 3.367
     },
     {
       "id": "06-cafe-window",
-      "label": "咖啡窗边",
+      "label": "Cafe window",
       "file": "06-cafe-window.png",
       "latency_s": 3.658
     },
     {
       "id": "07-arms-open",
-      "label": "张开双臂",
+      "label": "Arms wide open",
       "file": "07-arms-open.png",
       "latency_s": 3.323
     },
     {
       "id": "08-suitcase",
-      "label": "行李箱小坐",
+      "label": "Sitting on a suitcase",
       "file": "08-suitcase.png",
       "latency_s": 3.661
     },
     {
       "id": "09-doorway-frame",
-      "label": "门框框景",
+      "label": "Framed in a doorway",
       "file": "09-doorway-frame.png",
       "latency_s": 3.485
     },
     {
       "id": "10-map",
-      "label": "低头看地图",
+      "label": "Reading a map",
       "file": "10-map.png",
       "latency_s": 3.324
     }

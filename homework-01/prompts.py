@@ -17,65 +17,65 @@ STYLE = (
     "realistic proportions, no text, no logos, no watermark"
 )
 
-# (id, Chinese label, scene and pose)
+# (id, label, scene and pose)
 POSES = [
     (
         "01-back-view",
-        "背影远眺",
+        "Back view, looking out",
         "standing with their back to the camera on a cliffside viewpoint, "
         "looking out over a wide turquoise bay, hands relaxed at their sides",
     ),
     (
         "02-look-back",
-        "回眸一瞥",
+        "Glance back",
         "walking away from the camera along a narrow cobblestone alley with "
         "pastel houses, glancing back over one shoulder with a soft smile",
     ),
     (
         "03-sit-steps",
-        "台阶侧坐",
+        "Sitting sideways on steps",
         "sitting sideways on old stone steps, one knee raised, one arm resting "
         "on the knee, looking away from the camera toward the street",
     ),
     (
         "04-walk-toward",
-        "迎面走来",
+        "Walking toward the camera",
         "walking toward the camera mid-stride on a sunny city sidewalk, "
         "one hand adjusting a straw hat, looking down and smiling",
     ),
     (
         "05-railing",
-        "倚靠栏杆",
+        "Leaning on a railing",
         "leaning forward with both elbows on a white seaside railing, "
         "body turned three-quarters away, gazing at sailboats on the sea",
     ),
     (
         "06-cafe-window",
-        "咖啡窗边",
+        "Cafe window",
         "sitting at a small table by a cafe window, holding a coffee cup "
         "with both hands, looking out of the window, side profile",
     ),
     (
         "07-arms-open",
-        "张开双臂",
+        "Arms wide open",
         "standing on a green hilltop seen from behind, arms stretched wide "
         "open toward rolling mountains and a big sky",
     ),
     (
         "08-suitcase",
-        "行李箱小坐",
+        "Sitting on a suitcase",
         "sitting on a vintage suitcase on an empty train platform, "
         "legs crossed, reading a paper ticket, an old train in the background",
     ),
     (
         "09-doorway-frame",
-        "门框框景",
+        "Framed in a doorway",
         "standing in a tall stone archway, one shoulder leaning against the "
         "frame, arms loosely crossed, framed by the arch, looking to the side",
     ),
     (
         "10-map",
-        "低头看地图",
+        "Reading a map",
         "standing at a quiet street corner, holding an unfolded paper map "
         "with both hands, looking down at it, candid unposed moment",
     ),
