@@ -21,7 +21,7 @@ API_KEY_VAR = "NEBIUS_API_KEY"
 # (GLM-5.3-Flash) runs on OpenRouter. Set OPENROUTER_API_KEY in .env to switch;
 # OPENROUTER_MODEL overrides the model id. The fallbacks are left out there.
 if os.environ.get("OPENROUTER_API_KEY") and not os.environ.get("NEBIUS_API_KEY"):
-    MODEL_NAME = os.environ.get("OPENROUTER_MODEL", "z-ai/glm-5.3-flash:free")
+    MODEL_NAME = os.environ.get("OPENROUTER_MODEL", "z-ai/glm-5.3-flash")
     FALLBACK_NAMES = ()
     BASE_URL = "https://openrouter.ai/api/v1"
     API_KEY_VAR = "OPENROUTER_API_KEY"

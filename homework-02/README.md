@@ -33,7 +33,7 @@ cp .env.example .env         # then fill in; .env is git-ignored
 `.env`:
 
 - `NEBIUS_API_KEY`: a [Token Factory](https://docs.tokenfactory.nebius.com/quickstart) API key (needed for every question)
-  - No Token Factory key? Leave it empty and set `OPENROUTER_API_KEY` instead: [`agent_utils.py`](agent_utils.py) then runs the same model, GLM-5.3-Flash, on [OpenRouter](https://openrouter.ai/z-ai/glm-5.3-flash:free) (free variant by default, rate limited).
+  - No Token Factory key? Leave it empty and set `OPENROUTER_API_KEY` instead: [`agent_utils.py`](agent_utils.py) then runs the same model, GLM-5.3-Flash, on [OpenRouter](https://openrouter.ai/z-ai/glm-5.3-flash) (paid, a few cents for the homework; the free variant is gone).
 - `BUCKET`: an Object Storage bucket name, no `s3://` (Q1–Q2)
 - `IMAGE_ENDPOINT`, `VIDEO_ENDPOINT`, `VIDEO_TOKEN`: only for lessons 2.1–2.2, not needed for the homework
 
@@ -62,11 +62,13 @@ nebius ai job list           # no unfinished Job
 
 ## Answers
 
+Q4–Q6 ran on 2026-12-11 with GLM-5.3-Flash on OpenRouter (no Token Factory key).
+
 | Q | Answer |
 |---|---|
 | 1. Tool calls (Endpoint) | _TODO_ |
 | 2. Images from the Jobs | _TODO_ |
 | 3. Cost per image | _TODO_ |
-| 4. PASS with the shorter brief | _TODO_ |
-| 5. Matches out of 15 | _TODO_ |
-| 6. Reviews with one batch | _TODO_ |
+| 4. PASS with the shorter brief | 2 (`02-first-image.png`, `h100_k01_illustration.png`) |
+| 5. Matches out of 15 | 14 (closest option: 15) |
+| 6. Reviews with one batch | 2, no video made |
