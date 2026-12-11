@@ -33,6 +33,7 @@ cp .env.example .env         # then fill in; .env is git-ignored
 `.env`:
 
 - `NEBIUS_API_KEY`: a [Token Factory](https://docs.tokenfactory.nebius.com/quickstart) API key (needed for every question)
+  - No Token Factory key? Leave it empty and set `OPENROUTER_API_KEY` instead: [`agent_utils.py`](agent_utils.py) then runs the same model, GLM-5.3-Flash, on [OpenRouter](https://openrouter.ai/z-ai/glm-5.3-flash:free) (free variant by default, rate limited).
 - `BUCKET`: an Object Storage bucket name, no `s3://` (Q1–Q2)
 - `IMAGE_ENDPOINT`, `VIDEO_ENDPOINT`, `VIDEO_TOKEN`: only for lessons 2.1–2.2, not needed for the homework
 

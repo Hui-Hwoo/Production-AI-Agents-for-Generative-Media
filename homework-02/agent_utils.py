@@ -14,19 +14,27 @@ from pydantic_ai.messages import FunctionToolCallEvent
 
 MODEL_NAME = "zai-org/GLM-5.3-Flash"  # the model from 2.2
 FALLBACK_NAMES = ("MiniMaxAI/MiniMax-M3.1-Flash", "nvidia/Nemotron-3.5-Super-VL")
+BASE_URL = "https://api.tokenfactory.nebius.com/v1/"
+API_KEY_VAR = "NEBIUS_API_KEY"
+
+# Change from the course code: without a Token Factory key, the same judge model
+# (GLM-5.3-Flash) runs on OpenRouter. Set OPENROUTER_API_KEY in .env to switch;
+# OPENROUTER_MODEL overrides the model id. The fallbacks are left out there.
+if os.environ.get("OPENROUTER_API_KEY") and not os.environ.get("NEBIUS_API_KEY"):
+    MODEL_NAME = os.environ.get("OPENROUTER_MODEL", "z-ai/glm-5.3-flash:free")
+    FALLBACK_NAMES = ()
+    BASE_URL = "https://openrouter.ai/api/v1"
+    API_KEY_VAR = "OPENROUTER_API_KEY"
 
 
 def token_factory_model(model_name: str):
-    """One model on Nebius Token Factory, with no fallback: every answer comes from this model."""
+    """One model on Nebius Token Factory (or OpenRouter, see above), with no fallback."""
     from pydantic_ai.models.openai import OpenAIChatModel
     from pydantic_ai.providers.openai import OpenAIProvider
 
     return OpenAIChatModel(
         model_name=model_name,
-        provider=OpenAIProvider(
-            base_url="https://api.tokenfactory.nebius.com/v1/",
-            api_key=os.environ["NEBIUS_API_KEY"],
-        ),
+        provider=OpenAIProvider(base_url=BASE_URL, api_key=os.environ[API_KEY_VAR]),
     )
 
 
