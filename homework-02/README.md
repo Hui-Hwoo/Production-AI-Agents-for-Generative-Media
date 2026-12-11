@@ -62,13 +62,13 @@ nebius ai job list           # no unfinished Job
 
 ## Answers
 
-Q4–Q6 ran on 2026-12-11 with GLM-5.3-Flash on OpenRouter (no Token Factory key).
+All questions ran on 2026-12-11, spot H100 in eu-north1, with GLM-5.3-Flash on OpenRouter as the agent and judge model (no Token Factory key).
 
 | Q | Answer |
 |---|---|
-| 1. Tool calls (Endpoint) | _TODO_ |
-| 2. Images from the Jobs | _TODO_ |
-| 3. Cost per image | _TODO_ |
+| 1. Tool calls (Endpoint) | 3 (`start_endpoint`, `generate_image`, `stop_endpoint`) |
+| 2. Images from the Jobs | 4 (the 6-prompt call was refused with `ModelRetry`, the retry sent 4) |
+| 3. Cost per image | $0.031 (Job ran 215 s for 4 images at $2.07/h) → $0.03 |
 | 4. PASS with the shorter brief | 2 (`02-first-image.png`, `h100_k01_illustration.png`) |
 | 5. Matches out of 15 | 14 (closest option: 15) |
 | 6. Reviews with one batch | 2, no video made |
